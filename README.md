@@ -33,7 +33,7 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/ozmerensky/JOB-QUEUE.git
-cd job-queue
+cd JOB-QUEUE
 ```
 
 ## Setup
@@ -90,8 +90,9 @@ GitHub Actions automatically test and validate every code change:
 - `tests/` — Unit and integration test files
 
 
-## AI Workflow Detail:
- Leveraged LLMs to simulate race conditions and edge cases in the priority logic, and used AI-driven debugging to refine the State Machine transitions and retry mechanisms. This approach ensured that the system is robust under high load and can gracefully handle failure scenarios, which are often difficult to replicate in traditional testing environments.
+## AI-Assisted Engineering & Validation
+
+AI tools helped brainstorm edge cases for priority scheduling, multi-worker processing, job-state transitions, and retry exhaustion. The relevant scenarios were reviewed and encoded as deterministic Jest tests; the test suite, rather than AI output, is used to validate the behavior.
 
 
 ## Notes
